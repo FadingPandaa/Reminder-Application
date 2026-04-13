@@ -1,0 +1,40 @@
+﻿<Window x:Class="Reminder.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Reminder"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Height=" 450" Width=" 800">
+        
+        <!-- List view to append chats-->
+        <ListView 
+            Height="300"
+            Width="400"
+            x:Name="chat_append"
+            Margin="0,0,0,145"
+            
+            />
+        <!-- textbox to collect user task-->
+        <TextBox
+            Height="30"
+            Width="400"
+            x:Name="user_task"
+            Margin="0,210,0,0"
+            
+            />
+        <!-- button for sub-task-->
+        <Button
+            Height="30"
+            Width="400"
+            Content="set_reminder"
+             Margin="0,290,0,0"
+            Click="set_reminder"
+            />
+        
+
+
+
+    </Grid>
+</Window>
