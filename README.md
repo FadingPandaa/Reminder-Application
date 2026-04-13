@@ -10,13 +10,14 @@ The Reminder application allows users to create and manage reminders for tasks o
 ---------------
 ⚙️ Features
 
-* bCreate reminders
+* Create reminders
 * Display scheduled reminders
 * Simple user interaction
 * Lightweight and easy to use
 
 --------------------------
 🛠️ Technologies Used
+
 - C#
 - .NET Framework / .NET Core
 - Console Application
